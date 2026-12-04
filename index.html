@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>خلف | المنيو</title>
+  <meta name="description" content="منيو خلف التفاعلي — شاورما عالفحم بالخبز الأبيض والأحمر، برجر ومشروبات. اطلب مباشرة عبر واتساب.">
+  <meta name="theme-color" content="#170A05">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/shawarma-slice.webp" imagesrcset="assets/img/shawarma-slice-m.webp 720w, assets/img/shawarma-slice.webp 1280w" imagesizes="100vw">
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem('khalaf-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#menu">تخطَّ إلى المنيو</a>
+
+  <!-- ===== الشريط العلوي ===== -->
+  <header class="topbar" id="topbar">
+    <a class="topbar__logo" href="#top" aria-label="خلف — العودة للأعلى">
+      <span class="logo-plate"><img src="assets/logo.svg" alt="شعار خلف" width="72" height="55"></span>
+    </a>
+    <div class="topbar__actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الفاتح والداكن">
+        <span class="theme-toggle__track"><span class="theme-toggle__knob">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        </span></span>
+      </button>
+      <button class="cart-btn" id="cartBtnTop" type="button" aria-label="عرض السلة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.3 11.1a2 2 0 0 1-2 1.9H8.3a2 2 0 0 1-2-1.9L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="cart-btn__label">السلة</span>
+        <span class="cart-btn__count" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== الافتتاحية ===== -->
+    <section class="hero" id="top" aria-label="خلف">
+      <div class="hero__bg" aria-hidden="true" data-gallery data-hero data-interval="4200">
+        <div class="media__stack">
+          <img class="xf is-on" src="assets/img/shawarma-slice.webp" srcset="assets/img/shawarma-slice-m.webp 720w, assets/img/shawarma-slice.webp 1280w" sizes="100vw" alt="" decoding="async" fetchpriority="high" data-label="شاورما عالفحم" style="object-position:42% 50%;--px:-2%;--py:1%">
+          <img class="xf" src="assets/img/burger.webp" srcset="assets/img/burger-m.webp 720w, assets/img/burger.webp 1280w" sizes="100vw" alt="" decoding="async" loading="lazy" data-label="البرجر" style="object-position:74% 56%;--px:2%;--py:-1%">
+          <img class="xf" src="assets/img/wrap.webp" srcset="assets/img/wrap-m.webp 720w, assets/img/wrap.webp 1280w" sizes="100vw" alt="" decoding="async" loading="lazy" data-label="الشاورما" style="object-position:62% 60%;--px:-1.5%;--py:-1.5%">
+        </div>
+      </div>
+      <span class="ember" aria-hidden="true"></span>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__copy" data-hero-copy>
+        <div class="hero__logo logo-plate logo-plate--lg"><img src="assets/logo.svg" alt="خلف — شاورما عالفحم" width="472" height="360"></div>
+        <span class="hero__kicker"><i></i>منيو خلف<i></i></span>
+        <h1 class="hero__title"><span>شاورما</span> <span>عالفحم</span></h1>
+        <p class="hero__statement" data-brand-statement></p>
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--lg" href="#menu" id="exploreBtn">
+            <span>استكشف المنيو</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          </a>
+          <span class="hero__meta"><b data-product-count></b> صنفًا · اطلب عبر واتساب</span>
+        </div>
+        <nav class="hero__links" aria-label="انتقال سريع"><a href="#cat-shawarma" data-go-link="shawarma">الشاورما</a><a href="#cat-burger" data-go-link="burger">البرجر</a><a href="#cat-drinks" data-go-link="drinks">المشروبات</a></nav>
+      </div>
+      <div class="hero__now" aria-hidden="true">
+        <span class="hero__now-label" data-hero-label>شاورما عالفحم</span>
+        <span class="hero__segs"><span class="hero__seg is-on"><i></i></span><span class="hero__seg"><i></i></span><span class="hero__seg"><i></i></span></span>
+      </div>
+    </section>
+
+    <!-- ===== تنقل الأقسام ===== -->
+    <nav class="catnav" id="catnav" aria-label="أقسام المنيو">
+      <div class="catnav__track" id="catnavTrack"></div>
+    </nav>
+
+    <div id="menu" class="menu" tabindex="-1"></div>
+
+    <footer class="footer">
+      <div class="logo-plate logo-plate--md"><img src="assets/logo.svg" alt="خلف" width="472" height="360" loading="lazy"></div>
+      <p class="footer__contact">للتواصل: <a data-phone href="tel:0506886135" dir="ltr">050 688 6135</a></p>
+      <small>الصور للتوضيح</small>
+      <p class="credit" lang="en" dir="ltr" aria-label="Designed by HUNNYBUNNY">
+        <span class="credit__by" aria-hidden="true">Designed by</span>
+        <span class="credit__name" aria-hidden="true">HUNNYBUNNY</span>
+      </p>
+    </footer>
+  </main>
+
+  <!-- ===== شريط السلة (جوال) ===== -->
+  <button class="cartbar" id="cartBar" type="button" aria-label="عرض السلة">
+    <span class="cartbar__count"><b data-cart-count>0</b> <span data-cart-word>منتج</span></span>
+    <span class="cartbar__label">عرض السلة</span>
+    <span class="cartbar__total"><b data-cart-total>0</b> <svg class="sar" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال" focusable="false"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span>
+  </button>
+
+  <!-- ===== تفاصيل المنتج ===== -->
+  <div class="layer" id="productLayer" aria-hidden="true">
+    <div class="layer__backdrop" data-close></div>
+    <section class="pd" role="dialog" aria-modal="true" aria-labelledby="pdName" id="pd">
+      <button class="icon-btn pd__close" type="button" data-close aria-label="إغلاق">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="pd__stage"><div class="pd__visual" id="pdVisual"></div><span class="pd__cat" id="pdCat"></span></div>
+      <div class="pd__body">
+        <div class="pd__scroll" id="pdScroll">
+          <span class="pd__grab" aria-hidden="true"></span>
+          <h2 class="pd__name" id="pdName"></h2>
+          <p class="pd__price"><b id="pdUnit"></b> <svg class="sar" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال" focusable="false"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></p>
+          <form id="pdForm" class="pd__form" autocomplete="off"></form>
+        </div>
+        <div class="pd__footer">
+          <div class="stepper" role="group" aria-label="الكمية">
+            <button type="button" data-qty="1" aria-label="زيادة">+</button>
+            <output id="pdQty">1</output>
+            <button type="button" data-qty="-1" aria-label="نقصان">−</button>
+          </div>
+          <button class="btn btn--primary pd__add" type="button" id="pdAdd">
+            <span id="pdAddLabel">أضف للسلة</span>
+            <span class="pd__add-total"><b id="pdTotal">0</b> <svg class="sar" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال" focusable="false"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== السلة ===== -->
+  <div class="layer" id="cartLayer" aria-hidden="true">
+    <div class="layer__backdrop" data-close></div>
+    <aside class="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <header class="cart__head">
+        <h2 id="cartTitle">سلتك</h2>
+        <span class="cart__sub"><b data-cart-count>0</b> <span data-cart-word>منتج</span></span>
+        <button class="icon-btn" type="button" data-close aria-label="إغلاق السلة"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </header>
+      <div class="cart__list" id="cartList"></div>
+      <footer class="cart__foot" id="cartFoot">
+        <div class="cart__row"><span>المجموع الفرعي</span><span><b id="cartSubtotal">0</b> <svg class="sar" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال" focusable="false"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></div>
+        <p class="cart__note" id="cartUnpriced" hidden>بعض الإضافات يُحدَّد سعرها عند تأكيد الطلب مع المطعم.</p>
+        <div class="cart__row cart__row--total"><span>الإجمالي</span><span><b id="cartTotal">0</b> <svg class="sar" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال" focusable="false"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></div>
+        <a class="btn btn--wa" id="checkoutBtn" href="https://wa.me/966506886135" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.3 14.8L2.4 21.8l4.9-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
+          <span>إتمام الطلب عبر واتساب</span>
+        </a>
+        <p class="cart__fine">سيفتح واتساب برسالة طلبك جاهزة — اضغط «إرسال» داخل واتساب لإتمام الطلب.</p>
+      </footer>
+    </aside>
+  </div>
+
+  <!-- ===== تأكيد واتساب ===== -->
+  <div class="layer" id="waLayer" aria-hidden="true">
+    <div class="layer__backdrop" data-close></div>
+    <section class="wa-modal" role="dialog" aria-modal="true" aria-labelledby="waTitle">
+      <span class="wa-modal__icon" aria-hidden="true"></span>
+      <h2 id="waTitle">رسالة طلبك جاهزة</h2>
+      <p>لم يُرسَل الطلب بعد. في واتساب اضغط <b>إرسال</b> ليصل طلبك إلى خلف. إن لم يُفتح واتساب، اضغط الزر أدناه.</p>
+      <a class="btn btn--wa" id="waReopen" href="https://wa.me/966506886135" target="_blank" rel="noopener">فتح واتساب</a>
+      <div class="wa-modal__actions">
+        <button class="btn btn--ghost" type="button" data-close>الرجوع للسلة</button>
+        <button class="btn btn--ghost" type="button" id="waClear">تفريغ السلة بعد الإرسال</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
